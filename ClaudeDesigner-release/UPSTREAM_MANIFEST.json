@@ -1,0 +1,30 @@
+{
+  "anthropics_skills_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "official_plugins_commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+  "git_blob_sha1_by_path": {
+    "claude-designer/references/algorithmic-art.md": "634f6fa42e4e697fa6afd293acd7fb8246574876",
+    "claude-designer/references/algorithmic-art-LICENSE.txt": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+    "claude-designer/references/brand-guidelines.md": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59",
+    "claude-designer/references/brand-guidelines-LICENSE.txt": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+    "claude-designer/references/canvas-design.md": "9f63fee82de84cd4230e1d0e322247b61eb4c94c",
+    "claude-designer/references/canvas-design-LICENSE.txt": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+    "claude-designer/references/frontend-design.md": "a5333457c414d20d625f307df945842c0952ecc3",
+    "claude-designer/references/frontend-design-LICENSE.txt": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+    "claude-designer/references/slack-gif-creator.md": "16660d8ceb77af47986bba1c9176c2ff3f287a91",
+    "claude-designer/references/slack-gif-creator-LICENSE.txt": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+    "claude-designer/references/theme-factory.md": "90dfceaf2ecdc191a4dcfb0069768a9560638998",
+    "claude-designer/references/theme-factory-LICENSE.txt": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+    "claude-designer/references/web-artifacts-builder.md": "8b39b19f259b4216ecb07574741dd8eaa9863a07",
+    "claude-designer/references/web-artifacts-builder-LICENSE.txt": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+    "claude-designer/references/webapp-testing.md": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+    "claude-designer/references/webapp-testing-LICENSE.txt": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+    "claude-designer/upstream/skills/algorithmic-art/templates/viewer.html": "630cc1f62df51deac69b3246b2dfeb1e68dae024",
+    "claude-designer/upstream/skills/algorithmic-art/templates/generator_template.js": "e263fbde985cd4b84b28e6a8eaf07fca3fcd3557",
+    "claude-designer/upstream/skills/webapp-testing/scripts/with_server.py": "431f2eba16b268b7f3e2ae4daae9db41c0289b6d",
+    "claude-designer/upstream/skills/web-artifacts-builder/scripts/init-artifact.sh": "7d1022d88bec529f00ef385e10ed6084601d710b",
+    "claude-designer/upstream/skills/web-artifacts-builder/scripts/bundle-artifact.sh": "c13d229e0523623a23f979771ccf99ac149c8bfb",
+    "claude-designer/references/playground.md": "e8b2da023f4bfb25907fb7a48e8234bbd0e1cb7d",
+    "claude-designer/references/design-playground.md": "1d2fefce1650251ed6bc5c8bf71cc6fd5ce1ebb7",
+    "claude-designer/references/playground-LICENSE.txt": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  }
+}
