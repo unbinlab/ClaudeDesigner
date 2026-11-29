@@ -1,57 +1,92 @@
 # ClaudeDesigner
 
-A design workflow skill for interface audits, focused refinements and redesigns. Built for people who want a clear, usable product rather than a fixed template.
+**A design workflow skill for interfaces that need to be clear, usable, and considered.**
 
-**Independent community project. Not an Anthropic product; not affiliated with or endorsed by Anthropic.** The project name is pending trademark permission review before public release.
+ClaudeDesigner helps an agent audit, refine, or redesign an interface with the user's task and the existing product as its starting point. It brings together a routing guide, selected Anthropic design references, and practical guidance for professional workspaces.
 
-## What it does
+> **Early preview.** This is an independent community project, not an Anthropic product, and is not affiliated with or endorsed by Anthropic. The project name's trademark permission is under review.
 
-- Routes an audit, local improvement or redesign according to the user's request.
-- Works from real user tasks, existing interfaces and project constraints.
-- Covers professional app layouts, useful copy, meaningful visualizations and interaction states.
-- Respects keyboard navigation, accessibility and platform conventions.
-- Refers to Anthropic's published design guidance; original snapshots and selected helpers are included as third-party materials.
+[中文说明](#中文说明) · [Install](#install) · [Usage](#usage) · [Sources & license](#sources--license)
 
-## Install locally
+## What it helps with
 
-Requires an agent client that supports the Agent Skills directory format. Select the destination for your client and copy the entire skill folder. These commands refuse to overwrite an existing installation.
+| Work | How the skill approaches it |
+| --- | --- |
+| **Audit** | Identify important problems in hierarchy, usability, and interaction; report findings without editing when the request is audit-only. |
+| **Refine** | Improve the requested area while preserving the existing design system and working behavior. |
+| **Redesign** | Reconsider the layout and interaction around real user tasks, content, and constraints. |
+| **Visual work** | Route to the relevant design references and available tools for posters, generative art, web artifacts, and other media. |
 
-**Codex (macOS / Linux):**
+The guidance favors meaningful labels, honest states, accessible controls, and appropriate information density. User requirements and project rules take priority over style defaults.
+
+## Install
+
+Clone the repository first:
+
+```sh
+git clone https://github.com/unbinlab/ClaudeDesigner.git
+cd ClaudeDesigner
+```
+
+Copy the skill into **one** of the following locations. The commands stop if a folder with the same name already exists.
+
+**Codex (macOS / Linux)**
 
 ```sh
 mkdir -p "$HOME/.codex/skills"
-test ! -e "$HOME/.codex/skills/claude-designer" && cp -R claude-designer "$HOME/.codex/skills/claude-designer"
+test ! -e "$HOME/.codex/skills/claude-designer" &&
+  cp -R claude-designer "$HOME/.codex/skills/claude-designer"
 ```
 
-**Antigravity global skills:**
+**Antigravity (global skills)**
 
 ```sh
 mkdir -p "$HOME/.gemini/config/skills"
-test ! -e "$HOME/.gemini/config/skills/claude-designer" && cp -R claude-designer "$HOME/.gemini/config/skills/claude-designer"
+test ! -e "$HOME/.gemini/config/skills/claude-designer" &&
+  cp -R claude-designer "$HOME/.gemini/config/skills/claude-designer"
 ```
 
-Run commands from the repository root. If the target already exists, review and back it up before replacing it. Skill discovery depends on client version and settings. No automatic client changes are made.
+If the target already exists, review and back it up before replacing it. Discovery depends on the client version and its configuration. Copying the folder has been checked in isolated directories; interactive client discovery has not yet been verified.
 
 ## Usage
 
-Invoke `claude-designer` with a concrete task. Examples:
+Ask your agent to use `claude-designer`, and provide the relevant code, screens, and constraints:
 
-- “Audit the information hierarchy of this desktop app. Report findings only.”
-- “Refine this settings screen while preserving its interactions.”
-- “Design a dense reverse-engineering workbench, with a readable function list and inspector.”
+> Use ClaudeDesigner to audit this desktop workbench. Focus on information hierarchy, control labels, and keyboard navigation. Report findings before making changes.
 
-For existing products, provide the code, real UI state and constraints. A skill is guidance for an agent, not a design engine or guarantee of visual quality.
+Other starting points:
 
-## What's included
+- “Refine this settings screen while preserving its existing interactions.”
+- “Redesign this monitor so I can tell whether the agent is working, waiting, or blocked.”
+- “Design a poster from this brief, using only the essential text.”
 
-The primary instructions are in `claude-designer/SKILL.md`. `references/` includes source links and preserved upstream reference snapshots with their licenses. `upstream/` includes selected helper scripts and templates; they are not run automatically and may need additional dependencies. Upstream theme definitions, fonts, the theme showcase PDF and some upstream helpers are not included. The official source links in the skill may need internet access.
+ClaudeDesigner supplies instructions to an agent. It does not include a model, run automatically, or guarantee a particular visual result.
 
-The skill has passed a basic structure check. Interactive client discovery and a full design effectiveness evaluation are not yet verified for this release candidate.
+## What's inside
 
-## Attribution and license
+```text
+claude-designer/
+├── SKILL.md       # Main workflow and reference routing
+├── references/    # Design guidance, source links, and upstream licenses
+└── upstream/      # Selected upstream templates and helper scripts
+```
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the individual upstream license files. The project is distributed under [Apache-2.0](LICENSE); third-party materials retain their own notices and terms.
+Selected Anthropic reference snapshots and helpers are included. Helpers are **not** run automatically and may require additional dependencies. Theme definitions, fonts, the theme showcase PDF, and some upstream helpers are not included. See [release notes](RELEASE_NOTES.md) for the verification scope and known limitations.
 
-## Status
+## Sources & license
 
-Pre-release candidate. Public release and trademark permission review are pending. No claim of affiliation, official status, benchmark superiority or complete coverage of all Anthropic design materials is made.
+- [Third-party notices and pinned upstream versions](THIRD_PARTY_NOTICES.md)
+- [Upstream file manifest](UPSTREAM_MANIFEST.json)
+- [Apache-2.0 license](LICENSE)
+
+The included upstream files retain their respective license notices. This project does not claim to contain every Anthropic design resource or to outperform other design skills. Client discovery and real-world design effectiveness remain to be validated.
+
+---
+
+## 中文说明
+
+ClaudeDesigner 是一个设计工作流技能，帮助 Agent 根据你的要求进行**界面审计、局部优化或整体重设计**。它关注真实用户任务、信息层级、必要文字、交互状态和专业工具界面的可读性。
+
+使用时，先按上方说明把 `claude-designer` 文件夹复制到对应客户端的技能目录，再在任务中指定使用 ClaudeDesigner。提供现有界面、代码和具体限制，通常能让设计更贴合项目。
+
+本项目为**独立社区项目**，并非 Anthropic 官方产品，也未获其背书。项目名称的商标许可仍在核查中。完整来源与许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)；客户端识别与实际设计效果尚未完整验证。
